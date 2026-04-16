@@ -1,0 +1,6 @@
+definitions:
+  config:
+    /hst:hst/hst:configurations/samldemo/hst:catalog:
+      jcr:primaryType: hst:catalog
+      /samldemo-catalog:
+        jcr:primaryType: hst:containeritempackage

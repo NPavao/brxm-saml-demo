@@ -1,0 +1,6 @@
+site: samldemo
+group: samldemo
+project: samldemo
+module:
+  name: samldemo-repository-data-site-development
+  after: samldemo-repository-data-site

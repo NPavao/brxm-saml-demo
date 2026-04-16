@@ -1,0 +1,5 @@
+definitions:
+  namespace:
+    samldemo:
+      uri: http://www.samldemo.com/samldemo/nt/1.0
+      cnd: namespaces/samldemo.cnd

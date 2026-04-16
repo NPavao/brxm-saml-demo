@@ -1,0 +1,5 @@
+group: 
+  name: samldemo
+project: samldemo
+module:
+  name: samldemo-repository-data-webfiles

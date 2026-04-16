@@ -1,0 +1,7 @@
+group: 
+  name: samldemo
+  after: hippo-cms
+project: samldemo
+module: 
+  name: samldemo-repository-data-development
+  after: samldemo-repository-data-application
